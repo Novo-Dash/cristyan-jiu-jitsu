@@ -20,7 +20,7 @@ export default {
     "ads": "AW-10867370543",
     "adsLeadLabel": "o7UpCPWZ8LYdEK_U-70o",
     "adsBookedLabel": "cOOPCPiZ8LYdEK_U-70o",
-    "clarity": ""
+    "clarity": "zjrv9be5yg"
   },
   "booking": {
     "audience": null,

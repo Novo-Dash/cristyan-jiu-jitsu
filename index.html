@@ -7,7 +7,7 @@
     <meta name="description" content="Brazilian Jiu-Jitsu for kids and adults, Judo, Capoeira and Box Fitness in Hyannis, MA. Your first class is free." />
     <meta name="theme-color" content="#0D0D0F" />
     <!-- nd:tracking:start (Novo Dash kit; gerado de src/nd/client.ts, não editar à mão) -->
-    <script>window.__ND={"pixel":"1138325042076745","ga4":"","ads":"AW-10867370543","clarity":""}</script>
+    <script>window.__ND={"pixel":"1138325042076745","ga4":"","ads":"AW-10867370543","clarity":"zjrv9be5yg"}</script>
     <script>
       (function (n) {
         if (n.pixel) {
@@ -28,7 +28,11 @@
           if (n.ads) gtag('config', n.ads);
         }
         if (n.clarity) {
-          (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script",n.clarity);
+          // the queue is born now; the tag itself waits for load + idle, so it never weighs on the first paint (fleet rule, 28/10)
+          window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments) };
+          var go = function () { var t = document.createElement('script'); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + n.clarity; var y = document.getElementsByTagName('script')[0]; y.parentNode.insertBefore(t, y) };
+          var idle = function () { (window.requestIdleCallback || function (f) { setTimeout(f, 1) })(go, { timeout: 4000 }) };
+          if (document.readyState === 'complete') idle(); else addEventListener('load', idle);
         }
       })(window.__ND);
     </script>
