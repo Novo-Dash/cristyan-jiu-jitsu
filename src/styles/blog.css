@@ -42,6 +42,7 @@
 .ar__body h2,.ar__body h3{margin-top:1.9em;font:800 clamp(24px,calc(2vw / var(--zs,1)),34px)/1.02 var(--f-d);font-stretch:108%;text-transform:uppercase;color:var(--k)}
 .ar__body h3{font-size:clamp(20px,1.5vw,24px)}
 .ar__body > :first-child{margin-top:0;font-size:1.12em;color:var(--k)}
+.ar__body p a{color:var(--k);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .ar__ul{display:grid;gap:8px;padding:0;list-style:none}
 .ar__ul li{position:relative;padding-left:26px}
 .ar__ul li::before{content:"";position:absolute;left:4px;top:.62em;width:9px;height:9px;background:var(--r);rotate:45deg}

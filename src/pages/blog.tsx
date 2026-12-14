@@ -118,6 +118,7 @@ function Body({ blocks, photos }: { blocks: Block[]; photos?: Img[] }) {
       out.push(<ul key={i} className="ar__ul">{run.map((x) => <li key={x.x}>{x.x}</li>)}</ul>)
     } else if (b.t === 'h2') out.push(<h2 key={i}>{b.x}</h2>)
     else if (b.t === 'h3') out.push(<h3 key={i}>{b.x}</h3>)
+    else if (b.href) out.push(<p key={i}><a href={b.href} target="_blank" rel="noopener">{b.x}</a></p>)
     else out.push(<p key={i}>{b.x}</p>)
     // the post's extra photo (Boston: the kids' podium) after its opening paragraph
     if (i === 0 && photos?.length) out.push(<Fragment key="ph">{photos.map((ph) => <figure key={ph.src} className="ar__fig"><Photo photo={ph} sizes="(max-width: 899px) 92vw, 720px" /></figure>)}</Fragment>)
@@ -127,7 +128,7 @@ function Body({ blocks, photos }: { blocks: Block[]; photos?: Img[] }) {
 
 export function PostPage({ p }: { p: Post }) {
   const more = [...POSTS.filter((x) => x.slug !== p.slug && x.category === p.category), ...POSTS.filter((x) => x.slug !== p.slug && x.category !== p.category)].slice(0, 3)
-  const photos = p.photos?.map((n) => img(n as Name, p.slug === '2026-boston-fall-international-open' ? 'The kids team with their medals at the 2026 Boston Fall International Open' : p.title))
+  const photos = p.photos?.map((n) => img(n as Name, p.slug === '2026-boston-fall-international-open' ? 'The kids team with their medals at the 2026 Boston Fall International Open' : p.slug === '2026-ibjjf-world-no-gi-championship' ? 'Cosme Lima and Eduardo Pereira with their medals at the 2026 IBJJF World No-Gi' : p.title))
   return (
     <>
       <Hero eyebrow={`${p.category} · ${p.date}`} title={titleOf(p.title)} sub={p.desc} photo={coverOf(p)} pos="50% 40%"
