@@ -388,7 +388,7 @@ html.menu-open{overflow:hidden}
 .still .ps{height:auto}.still .ps__stage{display:none}.still .ps__flat{display:block;padding-block:clamp(70px,10vh,100px)}
 
 /* ── the space: a camera tour of the empty academy in one photo (Adryan, 11/11: not Lobo's walk-in) ── */
-.tr{position:relative;overflow-x:clip;height:calc(536svh / var(--zs,1));background:var(--k);color:var(--w)}
+.tr{position:relative;overflow-x:clip;height:calc(620svh / var(--zs,1));background:var(--k);color:var(--w)}
 .tr__stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;isolation:isolate}
 .tr__shot{position:absolute;inset:0;overflow:hidden;background:var(--k);font-style:normal}
 .tr__shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}

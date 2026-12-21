@@ -326,8 +326,12 @@ export const TOUR = {
       title: 'The front desk', text: 'Check in here, grab the water that comes with your trial class, and find gis and team gear.' },
     { shot: img('space_4', 'The empty training floor: grey and black mats, the Cristyan logo and the team mural on the wall'), pos: '50% 55%',
       title: 'The mat', text: 'A 5,000 sq ft academy. It started as a 1,000 sq ft room.', photo: img('kids_1', 'Kids lined up on the mat before class') },
-    { shot: img('space_5', 'From the logo rug at the door, the mat and the wall that reads train like a champion, grow like a family'), pos: '50% 4%',
+    // photo of 21/12 (Adryan): the logo wall seen across the mats, Cristyan's own shot
+    { shot: img('space_5b', 'Across the mats, the wall with the Cristyan logo and the team mural that reads train like a champion, grow like a family'), pos: '30% 40%',
       title: 'The logo wall', text: 'Train like a champion, grow like a family. Every team photo is taken here.', photo: img('adult_2', 'The adult team seated in front of the Cristyan logo') },
+    // the second mat, asked by Cristyan through Arthur (18/12): the whole academy, Jiu-Jitsu first and this room too
+    { shot: img('space_6', 'The second mat: heavy bags along the wall, the Cristyan diamond and a row of seats by the windows'), pos: '50% 45%',
+      title: 'The second mat', text: 'Heavy bags and a mat of its own. Capoeira, Judo and Box Fitness train here, while Jiu-Jitsu has the main floor.', photo: img('box_1', 'Box Fitness students in their stance in front of the heavy bags') },
   ],
   facts: [['168', 'students this season'], ['6', 'programs under one roof'], ['5', 'trial students per class at most']] as [string, string][],
 }
