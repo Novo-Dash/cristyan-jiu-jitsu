@@ -25,7 +25,7 @@ export const SITE = {
     facebook: 'https://www.facebook.com/people/Cristyan-Jiu-Jitsu-Academy/61581997049515/',
     youtube: 'https://www.youtube.com/channel/UClwQiANk5-BV0qWP6aGKBeQ',
   },
-  google: { rating: '5.0', count: 131, url: 'https://www.google.com/search?q=Cristyan+Brazilian+Jiu-Jitsu+Academy+Hyannis' },
+  google: { rating: '5.0', count: 140, url: 'https://www.google.com/search?q=Cristyan+Brazilian+Jiu-Jitsu+Academy+Hyannis' },
   logo: img('logo', 'Cristyan Jiu-Jitsu & Fitness'),
   logoWhite: img('logo_footer', 'Cristyan Jiu-Jitsu & Fitness'),
   students: 168,

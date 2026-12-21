@@ -84,7 +84,7 @@ export const GALLERY = {
 // ── what parents say (Google, verbatim as approved) ──
 export const VOICES = {
   title: { a: 'What parents ', b: 'say.' },
-  badge: { rating: '5.0', count: 131 },
+  badge: { rating: '5.0', count: 140 },
   reviews: [
     { text: 'A fantastic experience for my 6-year-old daughter and 4-year-old son, offering structured, professional instruction.', name: 'Shamus Kelley' },
     { text: "If you're looking to build confident kids, Cristyan BJJ Academy is exceptional. Coach and team know exactly how to mentor, discipline and have fun at the same time.", name: 'Daniel Eldridge' },
