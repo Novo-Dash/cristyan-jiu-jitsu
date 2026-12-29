@@ -333,7 +333,7 @@ export const TOUR = {
     { shot: img('space_6', 'The second mat: heavy bags along the wall, the Cristyan diamond and a row of seats by the windows'), pos: '50% 45%',
       title: 'The second mat', text: 'Heavy bags and a mat of its own. Capoeira, Judo and Box Fitness train here, while Jiu-Jitsu has the main floor.', photo: img('box_1', 'Box Fitness students in their stance in front of the heavy bags') },
   ],
-  facts: [['194', 'students this season'], ['6', 'programs under one roof'], ['5', 'trial students per class at most']] as [string, string][],
+  facts: [['194', 'students this season'], ['9', 'programs under one roof'], ['5', 'trial students per class at most']] as [string, string][],
 }
 
 // ── the head coach as a passport (instructors page) ──
